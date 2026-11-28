@@ -11,3 +11,9 @@
 [submodule "extern/NRD"]
 	path = extern/NRD
 	url = https://github.com/NVIDIA-RTX/NRD.git
+[submodule "extern/Streamline"]
+	path = extern/Streamline
+	url = https://github.com/community-shaders/Streamline.git
+[submodule "extern/dxvk"]
+	path = extern/dxvk
+	url = https://github.com/community-shaders/dxvk.git
