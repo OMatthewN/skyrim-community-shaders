@@ -1,0 +1,25 @@
+name: "Build AIO (manual)"
+
+# Manual build of the Community Shaders AIO package on a GitHub-hosted
+# Windows runner. Put this file into .github/workflows/ of your fork
+# (default branch), then run it from the Actions tab.
+
+on:
+    workflow_dispatch:
+
+permissions:
+    contents: read
+
+concurrency:
+    group: ${{ github.workflow }}-${{ github.ref }}
+    cancel-in-progress: true
+
+jobs:
+    build:
+        name: Build
+        uses: ./.github/workflows/_shared-build.yaml
+        with:
+            ref: ${{ github.ref }}
+            repository: ${{ github.repository }}
+            run-cpp: true
+            run-shader-validation: false
